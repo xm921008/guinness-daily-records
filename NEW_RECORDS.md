@@ -1,15 +1,16 @@
 # 吉尼斯世界纪录 · 新增动态
 
-- 检测时间（北京时间）：2026-12-01 09:29:57
+- 检测时间（北京时间）：2026-12-02 08:31:34
 - 数据源：吉尼斯世界纪录官网 sitemap（官方站点公开数据）
-- 本轮新增：**3** 条；本轮更新：**0** 条
-- 纪录库累计：**10771** 条
+- 本轮新增：**4** 条；本轮更新：**0** 条
+- 纪录库累计：**10775** 条
 
 ## 🆕 本轮新增纪录
 
-- [wee country big records celebrating st andrews day](https://www.guinnessworldrecords.com/news/2026/11/wee-country-big-records-celebrating-st-andrews-day)  `<sub>news · lastmod 2026-11-30</sub>`
-- [300000 rats make up this incredible record breaking videogame swarm](https://www.guinnessworldrecords.com/news/2026/11/300000-rats-make-up-this-incredible-record-breaking-videogame-swarm)  `<sub>news · lastmod 2026-11-30</sub>`
-- [simone barlaam on his transition from record breaking paralympian to gwr adjudicator](https://www.guinnessworldrecords.com/news/2026/11/simone-barlaam-on-his-transition-from-record-breaking-paralympian-to-gwr-adjudicator)  `<sub>news · lastmod 2026-11-20</sub>`
+- [us soccer phenom cavan sullivan adds three gwr titles to his award collection](https://www.guinnessworldrecords.com/news/2026/12/us-soccer-phenom-cavan-sullivan-adds-three-gwr-titles-to-his-award-collection)  `<sub>news · lastmod 2026-12-01</sub>`
+- [gta vi beats ocarina of time to become the most critically acclaimed game ever](https://www.guinnessworldrecords.com/news/2026/12/gta-vi-beats-ocarina-of-time-to-become-the-most-critically-acclaimed-game-ever)  `<sub>news · lastmod 2026-12-01</sub>`
+- [father and son face off for record spot by lifting the weight of a pig with their mouths](https://www.guinnessworldrecords.com/news/2026/12/father-and-son-face-off-for-record-spot-by-lifting-the-weight-of-a-pig-with-their-mouths)  `<sub>news · lastmod 2026-12-01</sub>`
+- [financial whiz named worlds youngest chartered accountant before hes old enough to vote](https://www.guinnessworldrecords.com/news/2026/12/financial-whiz-named-worlds-youngest-chartered-accountant-before-hes-old-enough-to-vote)  `<sub>news · lastmod 2026-11-30</sub>`
 
 ## 🔄 本轮更新纪录
 

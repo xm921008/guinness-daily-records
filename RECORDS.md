@@ -1,9 +1,13 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10771 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10775 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
+| [us soccer phenom cavan sullivan adds three gwr titles to his award collection](https://www.guinnessworldrecords.com/news/2026/12/us-soccer-phenom-cavan-sullivan-adds-three-gwr-titles-to-his-award-collection) | news | 2026 | 2026-12-01 |
+| [gta vi beats ocarina of time to become the most critically acclaimed game ever](https://www.guinnessworldrecords.com/news/2026/12/gta-vi-beats-ocarina-of-time-to-become-the-most-critically-acclaimed-game-ever) | news | 2026 | 2026-12-01 |
+| [father and son face off for record spot by lifting the weight of a pig with their mouths](https://www.guinnessworldrecords.com/news/2026/12/father-and-son-face-off-for-record-spot-by-lifting-the-weight-of-a-pig-with-their-mouths) | news | 2026 | 2026-12-01 |
+| [financial whiz named worlds youngest chartered accountant before hes old enough to vote](https://www.guinnessworldrecords.com/news/2026/12/financial-whiz-named-worlds-youngest-chartered-accountant-before-hes-old-enough-to-vote) | news | 2026 | 2026-11-30 |
 | [wee country big records celebrating st andrews day](https://www.guinnessworldrecords.com/news/2026/11/wee-country-big-records-celebrating-st-andrews-day) | news | 2026 | 2026-11-30 |
 | [300000 rats make up this incredible record breaking videogame swarm](https://www.guinnessworldrecords.com/news/2026/11/300000-rats-make-up-this-incredible-record-breaking-videogame-swarm) | news | 2026 | 2026-11-30 |
 | [who you gonna call robert oconnor ghostbusters collector wins title with 2300 items](https://www.guinnessworldrecords.com/news/2026/11/who-you-gonna-call-robert-oconnor-ghostbusters-collector-wins-title-with-2300-items) | news | 2026 | 2026-11-27 |
@@ -2000,7 +2004,3 @@
 | [ryan reynolds and hugh jackman celebrate as deadpool and wolverine breaks world record](https://www.guinnessworldrecords.com/news/2024/7/ryan-reynolds-and-hugh-jackman-celebrate-as-deadpool-and-wolverine-breaks-world-record.html) | news | 2024 | 2024-07-24 |
 | [ryan reynolds and hugh jackman celebrate as deadpool and wolverine breaks world record](https://www.guinnessworldrecords.com/news/2024/7/ryan-reynolds-and-hugh-jackman-celebrate-as-deadpool-and-wolverine-breaks-world-record) | news | 2024 | 2024-07-24 |
 | [ultramarathoner conquers malaysia in just eight days](https://www.guinnessworldrecords.com/news/2024/7/ultramarathoner-conquers-malaysia-in-just-eight-days.html) | news | 2024 | 2024-07-24 |
-| [ultramarathoner conquers malaysia in just eight days](https://www.guinnessworldrecords.com/news/2024/7/ultramarathoner-conquers-malaysia-in-just-eight-days) | news | 2024 | 2024-07-24 |
-| [native american boy breaks record for longest hair on a teenager](https://www.guinnessworldrecords.com/news/2024/7/native-american-boy-breaks-record-for-longest-hair-on-a-teenager.html) | news | 2024 | 2024-07-23 |
-| [how conjoined twins were separated centuries ago by revolutionary surgeon](https://www.guinnessworldrecords.com/news/2024/7/how-conjoined-twins-were-separated-centuries-ago-by-revolutionary-surgeon.html) | news | 2024 | 2024-07-22 |
-| [how conjoined twins were separated centuries ago by revolutionary surgeon](https://www.guinnessworldrecords.com/news/2024/7/how-conjoined-twins-were-separated-centuries-ago-by-revolutionary-surgeon) | news | 2024 | 2024-07-22 |
