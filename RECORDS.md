@@ -1,12 +1,16 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10775 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10779 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
+| [spotify wrapped 2026 is out now are there any record breaking artists on your list](https://www.guinnessworldrecords.com/news/2026/12/spotify-wrapped-2026-is-out-now-are-there-any-record-breaking-artists-on-your-list) | news | 2026 | 2026-12-02 |
+| [14000 musicians of all ages gather in venezuela to take title for largest marching band](https://www.guinnessworldrecords.com/news/2026/12/14000-musicians-of-all-ages-gather-in-venezuela-to-take-title-for-largest-marching-band) | news | 2026 | 2026-12-02 |
 | [us soccer phenom cavan sullivan adds three gwr titles to his award collection](https://www.guinnessworldrecords.com/news/2026/12/us-soccer-phenom-cavan-sullivan-adds-three-gwr-titles-to-his-award-collection) | news | 2026 | 2026-12-01 |
 | [gta vi beats ocarina of time to become the most critically acclaimed game ever](https://www.guinnessworldrecords.com/news/2026/12/gta-vi-beats-ocarina-of-time-to-become-the-most-critically-acclaimed-game-ever) | news | 2026 | 2026-12-01 |
 | [father and son face off for record spot by lifting the weight of a pig with their mouths](https://www.guinnessworldrecords.com/news/2026/12/father-and-son-face-off-for-record-spot-by-lifting-the-weight-of-a-pig-with-their-mouths) | news | 2026 | 2026-12-01 |
+| [why the worlds tallest christmas tree needed its own aircraft warning lights](https://www.guinnessworldrecords.com/news/2026/11/why-the-worlds-tallest-christmas-tree-needed-its-own-aircraft-warning-lights) | news | 2026 | 2026-12-01 |
+| [take a tour of willy wonkas chocolate factory recreated with almost one million balloons](https://www.guinnessworldrecords.com/news/2026/12/take-a-tour-of-willy-wonkas-chocolate-factory-recreated-with-almost-one-million-balloons) | news | 2026 | 2026-11-30 |
 | [financial whiz named worlds youngest chartered accountant before hes old enough to vote](https://www.guinnessworldrecords.com/news/2026/12/financial-whiz-named-worlds-youngest-chartered-accountant-before-hes-old-enough-to-vote) | news | 2026 | 2026-11-30 |
 | [wee country big records celebrating st andrews day](https://www.guinnessworldrecords.com/news/2026/11/wee-country-big-records-celebrating-st-andrews-day) | news | 2026 | 2026-11-30 |
 | [300000 rats make up this incredible record breaking videogame swarm](https://www.guinnessworldrecords.com/news/2026/11/300000-rats-make-up-this-incredible-record-breaking-videogame-swarm) | news | 2026 | 2026-11-30 |
@@ -2000,7 +2004,3 @@
 | [worlds first test tube baby louise brown celebrates 46th birthday](https://www.guinnessworldrecords.com/news/2024/7/worlds-first-test-tube-baby-louise-brown-celebrates-46th-birthday.html) | news | 2024 | 2024-07-25 |
 | [royal canadian air force illuminates landmarks across the world for 100th anniver](https://www.guinnessworldrecords.com/news/commercial/2024/6/royal-canadian-air-force-illuminates-landmarks-across-the-world-for-100th-anniver.html) | news | 2024 | 2024-07-25 |
 | [awe inspiring athlete born without legs scores epic skateboarding record](https://www.guinnessworldrecords.com/news/2024/7/awe-inspiring-athlete-born-without-legs-scores-epic-skateboarding-record.html) | news | 2024 | 2024-07-24 |
-| [awe inspiring athlete born without legs scores epic skateboarding record](https://www.guinnessworldrecords.com/news/2024/7/awe-inspiring-athlete-born-without-legs-scores-epic-skateboarding-record) | news | 2024 | 2024-07-24 |
-| [ryan reynolds and hugh jackman celebrate as deadpool and wolverine breaks world record](https://www.guinnessworldrecords.com/news/2024/7/ryan-reynolds-and-hugh-jackman-celebrate-as-deadpool-and-wolverine-breaks-world-record.html) | news | 2024 | 2024-07-24 |
-| [ryan reynolds and hugh jackman celebrate as deadpool and wolverine breaks world record](https://www.guinnessworldrecords.com/news/2024/7/ryan-reynolds-and-hugh-jackman-celebrate-as-deadpool-and-wolverine-breaks-world-record) | news | 2024 | 2024-07-24 |
-| [ultramarathoner conquers malaysia in just eight days](https://www.guinnessworldrecords.com/news/2024/7/ultramarathoner-conquers-malaysia-in-just-eight-days.html) | news | 2024 | 2024-07-24 |
