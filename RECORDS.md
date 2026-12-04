@@ -1,14 +1,17 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10779 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10781 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
+| [indian girl who dreamt of fame hula hooped her way into the record books](https://www.guinnessworldrecords.com/news/2026/8/indian-girl-who-dreamt-of-fame-hula-hooped-her-way-into-the-record-books) | news | 2026 | 2026-12-03 |
+| [utah teenagers team up to create over 10000 origami frogs for largest display ever](https://www.guinnessworldrecords.com/news/2026/12/utah-teenagers-team-up-to-create-over-10000-origami-frogs-for-largest-display-ever) | news | 2026 | 2026-12-02 |
 | [spotify wrapped 2026 is out now are there any record breaking artists on your list](https://www.guinnessworldrecords.com/news/2026/12/spotify-wrapped-2026-is-out-now-are-there-any-record-breaking-artists-on-your-list) | news | 2026 | 2026-12-02 |
 | [14000 musicians of all ages gather in venezuela to take title for largest marching band](https://www.guinnessworldrecords.com/news/2026/12/14000-musicians-of-all-ages-gather-in-venezuela-to-take-title-for-largest-marching-band) | news | 2026 | 2026-12-02 |
 | [us soccer phenom cavan sullivan adds three gwr titles to his award collection](https://www.guinnessworldrecords.com/news/2026/12/us-soccer-phenom-cavan-sullivan-adds-three-gwr-titles-to-his-award-collection) | news | 2026 | 2026-12-01 |
 | [gta vi beats ocarina of time to become the most critically acclaimed game ever](https://www.guinnessworldrecords.com/news/2026/12/gta-vi-beats-ocarina-of-time-to-become-the-most-critically-acclaimed-game-ever) | news | 2026 | 2026-12-01 |
 | [father and son face off for record spot by lifting the weight of a pig with their mouths](https://www.guinnessworldrecords.com/news/2026/12/father-and-son-face-off-for-record-spot-by-lifting-the-weight-of-a-pig-with-their-mouths) | news | 2026 | 2026-12-01 |
+| [boating buddies race around eastern usa to become the all time fastest loopers](https://www.guinnessworldrecords.com/news/2026/12/boating-buddies-race-around-eastern-usa-to-become-the-all-time-fastest-loopers) | news | 2026 | 2026-12-01 |
 | [why the worlds tallest christmas tree needed its own aircraft warning lights](https://www.guinnessworldrecords.com/news/2026/11/why-the-worlds-tallest-christmas-tree-needed-its-own-aircraft-warning-lights) | news | 2026 | 2026-12-01 |
 | [take a tour of willy wonkas chocolate factory recreated with almost one million balloons](https://www.guinnessworldrecords.com/news/2026/12/take-a-tour-of-willy-wonkas-chocolate-factory-recreated-with-almost-one-million-balloons) | news | 2026 | 2026-11-30 |
 | [financial whiz named worlds youngest chartered accountant before hes old enough to vote](https://www.guinnessworldrecords.com/news/2026/12/financial-whiz-named-worlds-youngest-chartered-accountant-before-hes-old-enough-to-vote) | news | 2026 | 2026-11-30 |
@@ -249,7 +252,6 @@
 | [metroid featuring gamings most famous gender reveal turns 40 today](https://www.guinnessworldrecords.com/news/2026/8/metroid-featuring-gamings-most-famous-gender-reveal-turns-40-today) | news | 2026 | 2026-08-06 |
 | [from football to basketball meet the man breaking records one backheel at a time](https://www.guinnessworldrecords.com/news/2026/8/from-football-to-basketball-meet-the-man-breaking-records-one-backheel-at-a-time) | news | 2026 | 2026-08-06 |
 | [indian woman takes record for longest hair with beautiful raven tresses almost 9 ft long](https://www.guinnessworldrecords.com/news/2026/8/indian-woman-takes-record-for-longest-hair-with-beautiful-raven-tresses-almost-9-ft-long) | news | 2026 | 2026-08-06 |
-| [indian girl who dreamt of fame hula hooped her way into the record books](https://www.guinnessworldrecords.com/news/2026/8/indian-girl-who-dreamt-of-fame-hula-hooped-her-way-into-the-record-books) | news | 2026 | 2026-08-05 |
 | [plunge into the world of diving chess as record breakers story comes to us tv](https://www.guinnessworldrecords.com/news/2026/8/plunge-into-the-world-of-diving-chess-as-record-breakers-story-comes-to-us-tv) | news | 2026 | 2026-08-05 |
 | [david rush runs marathon wearing 125 t shirts in most gruelling records challenge yet](https://www.guinnessworldrecords.com/news/2026/8/david-rush-runs-marathon-wearing-125-t-shirts-in-most-gruelling-records-challenge-yet) | news | 2026 | 2026-08-05 |
 | [dad who dreamed of breaking a world record used gummy bears to make it a reality](https://www.guinnessworldrecords.com/news/2026/8/dad-who-dreamed-of-breaking-a-world-record-used-gummy-bears-to-make-it-a-reality) | news | 2026 | 2026-08-04 |
@@ -2002,5 +2004,3 @@
 | [man extends record by mirror typing wretched anti witchcraft book](https://www.guinnessworldrecords.com/news/2024/7/man-extends-record-by-mirror-typing-wretched-anti-witchcraft-book.html) | news | 2024 | 2024-07-25 |
 | [man extends record by mirror typing wretched anti witchcraft book](https://www.guinnessworldrecords.com/news/2024/7/man-extends-record-by-mirror-typing-wretched-anti-witchcraft-book) | news | 2024 | 2024-07-25 |
 | [worlds first test tube baby louise brown celebrates 46th birthday](https://www.guinnessworldrecords.com/news/2024/7/worlds-first-test-tube-baby-louise-brown-celebrates-46th-birthday.html) | news | 2024 | 2024-07-25 |
-| [royal canadian air force illuminates landmarks across the world for 100th anniver](https://www.guinnessworldrecords.com/news/commercial/2024/6/royal-canadian-air-force-illuminates-landmarks-across-the-world-for-100th-anniver.html) | news | 2024 | 2024-07-25 |
-| [awe inspiring athlete born without legs scores epic skateboarding record](https://www.guinnessworldrecords.com/news/2024/7/awe-inspiring-athlete-born-without-legs-scores-epic-skateboarding-record.html) | news | 2024 | 2024-07-24 |
