@@ -1,10 +1,13 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10781 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10784 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
+| [head to head american hairdresser shaves five skin fades in record breaking time](https://www.guinnessworldrecords.com/news/2026/12/head-to-head-american-hairdresser-shaves-five-skin-fades-in-record-breaking-time) | news | 2026 | 2026-12-04 |
+| [entomologist takes title for most insect tattoos after prior champion says he hates bugs](https://www.guinnessworldrecords.com/news/2026/12/entomologist-takes-title-for-most-insect-tattoos-after-prior-champion-says-he-hates-bugs) | news | 2026 | 2026-12-03 |
 | [indian girl who dreamt of fame hula hooped her way into the record books](https://www.guinnessworldrecords.com/news/2026/8/indian-girl-who-dreamt-of-fame-hula-hooped-her-way-into-the-record-books) | news | 2026 | 2026-12-03 |
+| [teacher builds worlds smallest camera thats tinier than a paperclip but takes pictures](https://www.guinnessworldrecords.com/news/2026/12/teacher-builds-worlds-smallest-camera-thats-tinier-than-a-paperclip-but-takes-pictures) | news | 2026 | 2026-12-03 |
 | [utah teenagers team up to create over 10000 origami frogs for largest display ever](https://www.guinnessworldrecords.com/news/2026/12/utah-teenagers-team-up-to-create-over-10000-origami-frogs-for-largest-display-ever) | news | 2026 | 2026-12-02 |
 | [spotify wrapped 2026 is out now are there any record breaking artists on your list](https://www.guinnessworldrecords.com/news/2026/12/spotify-wrapped-2026-is-out-now-are-there-any-record-breaking-artists-on-your-list) | news | 2026 | 2026-12-02 |
 | [14000 musicians of all ages gather in venezuela to take title for largest marching band](https://www.guinnessworldrecords.com/news/2026/12/14000-musicians-of-all-ages-gather-in-venezuela-to-take-title-for-largest-marching-band) | news | 2026 | 2026-12-02 |
@@ -2001,6 +2004,3 @@
 | [chris evans extends record with surprise deadpool wolverine appearance](https://www.guinnessworldrecords.com/news/2024/7/chris-evans-extends-record-with-surprise-deadpool-wolverine-appearance) | news | 2024 | 2024-07-29 |
 | [the ultimate guide to record breaking rollercoasters fastest tallest and most expensive](https://www.guinnessworldrecords.com/news/2024/7/the-ultimate-guide-to-record-breaking-rollercoasters-fastest-tallest-and-most-expensive.html) | news | 2024 | 2024-07-29 |
 | [largest gathering of centenarians record broken with combined age of over 7000](https://www.guinnessworldrecords.com/news/commercial/2024/7/largest-gathering-of-centenarians-record-broken-with-combined-age-of-over-7000.html) | news | 2024 | 2024-07-29 |
-| [man extends record by mirror typing wretched anti witchcraft book](https://www.guinnessworldrecords.com/news/2024/7/man-extends-record-by-mirror-typing-wretched-anti-witchcraft-book.html) | news | 2024 | 2024-07-25 |
-| [man extends record by mirror typing wretched anti witchcraft book](https://www.guinnessworldrecords.com/news/2024/7/man-extends-record-by-mirror-typing-wretched-anti-witchcraft-book) | news | 2024 | 2024-07-25 |
-| [worlds first test tube baby louise brown celebrates 46th birthday](https://www.guinnessworldrecords.com/news/2024/7/worlds-first-test-tube-baby-louise-brown-celebrates-46th-birthday.html) | news | 2024 | 2024-07-25 |
