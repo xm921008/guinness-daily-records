@@ -1,11 +1,13 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10784 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10786 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
+| [6 triathlons 6 continents 65 hours brazilian athlete breaks incredible ironman record](https://www.guinnessworldrecords.com/news/2026/12/6-triathlons-6-continents-65-hours-brazilian-athlete-breaks-incredible-ironman-record) | news | 2026 | 2026-12-07 |
+| [entomologist takes title for most insect tattoos after prior champion says he hates bugs](https://www.guinnessworldrecords.com/news/2026/12/entomologist-takes-title-for-most-insect-tattoos-after-prior-champion-says-he-hates-bugs) | news | 2026 | 2026-12-07 |
+| [boxer tony jeffries on his emotional retirement and headline making intro to the queen](https://www.guinnessworldrecords.com/news/2026/12/boxer-tony-jeffries-on-his-emotional-retirement-and-headline-making-intro-to-the-queen) | news | 2026 | 2026-12-04 |
 | [head to head american hairdresser shaves five skin fades in record breaking time](https://www.guinnessworldrecords.com/news/2026/12/head-to-head-american-hairdresser-shaves-five-skin-fades-in-record-breaking-time) | news | 2026 | 2026-12-04 |
-| [entomologist takes title for most insect tattoos after prior champion says he hates bugs](https://www.guinnessworldrecords.com/news/2026/12/entomologist-takes-title-for-most-insect-tattoos-after-prior-champion-says-he-hates-bugs) | news | 2026 | 2026-12-03 |
 | [indian girl who dreamt of fame hula hooped her way into the record books](https://www.guinnessworldrecords.com/news/2026/8/indian-girl-who-dreamt-of-fame-hula-hooped-her-way-into-the-record-books) | news | 2026 | 2026-12-03 |
 | [teacher builds worlds smallest camera thats tinier than a paperclip but takes pictures](https://www.guinnessworldrecords.com/news/2026/12/teacher-builds-worlds-smallest-camera-thats-tinier-than-a-paperclip-but-takes-pictures) | news | 2026 | 2026-12-03 |
 | [utah teenagers team up to create over 10000 origami frogs for largest display ever](https://www.guinnessworldrecords.com/news/2026/12/utah-teenagers-team-up-to-create-over-10000-origami-frogs-for-largest-display-ever) | news | 2026 | 2026-12-02 |
@@ -2002,5 +2004,3 @@
 | [wesley snipes steals hugh jackmans record with shock deadpool wolverine cameo](https://www.guinnessworldrecords.com/news/2024/7/wesley-snipes-steals-hugh-jackmans-record-with-shock-deadpool-wolverine-cameo) | news | 2024 | 2024-07-30 |
 | [chris evans extends record with surprise deadpool wolverine appearance](https://www.guinnessworldrecords.com/news/2024/7/chris-evans-extends-record-with-surprise-deadpool-wolverine-appearance.html) | news | 2024 | 2024-07-29 |
 | [chris evans extends record with surprise deadpool wolverine appearance](https://www.guinnessworldrecords.com/news/2024/7/chris-evans-extends-record-with-surprise-deadpool-wolverine-appearance) | news | 2024 | 2024-07-29 |
-| [the ultimate guide to record breaking rollercoasters fastest tallest and most expensive](https://www.guinnessworldrecords.com/news/2024/7/the-ultimate-guide-to-record-breaking-rollercoasters-fastest-tallest-and-most-expensive.html) | news | 2024 | 2024-07-29 |
-| [largest gathering of centenarians record broken with combined age of over 7000](https://www.guinnessworldrecords.com/news/commercial/2024/7/largest-gathering-of-centenarians-record-broken-with-combined-age-of-over-7000.html) | news | 2024 | 2024-07-29 |

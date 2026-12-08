@@ -1,16 +1,15 @@
 # 吉尼斯世界纪录 · 新增动态
 
-- 检测时间（北京时间）：2026-12-05 08:41:36
+- 检测时间（北京时间）：2026-12-08 08:35:00
 - 数据源：吉尼斯世界纪录官网 sitemap（官方站点公开数据）
-- 本轮新增：**3** 条；本轮更新：**0** 条
-- 纪录库累计：**10784** 条
+- 本轮新增：**2** 条；本轮更新：**1** 条
+- 纪录库累计：**10786** 条
 
 ## 🆕 本轮新增纪录
 
-- [head to head american hairdresser shaves five skin fades in record breaking time](https://www.guinnessworldrecords.com/news/2026/12/head-to-head-american-hairdresser-shaves-five-skin-fades-in-record-breaking-time)  `<sub>news · lastmod 2026-12-04</sub>`
-- [entomologist takes title for most insect tattoos after prior champion says he hates bugs](https://www.guinnessworldrecords.com/news/2026/12/entomologist-takes-title-for-most-insect-tattoos-after-prior-champion-says-he-hates-bugs)  `<sub>news · lastmod 2026-12-03</sub>`
-- [teacher builds worlds smallest camera thats tinier than a paperclip but takes pictures](https://www.guinnessworldrecords.com/news/2026/12/teacher-builds-worlds-smallest-camera-thats-tinier-than-a-paperclip-but-takes-pictures)  `<sub>news · lastmod 2026-12-03</sub>`
+- [6 triathlons 6 continents 65 hours brazilian athlete breaks incredible ironman record](https://www.guinnessworldrecords.com/news/2026/12/6-triathlons-6-continents-65-hours-brazilian-athlete-breaks-incredible-ironman-record)  `<sub>news · lastmod 2026-12-07</sub>`
+- [boxer tony jeffries on his emotional retirement and headline making intro to the queen](https://www.guinnessworldrecords.com/news/2026/12/boxer-tony-jeffries-on-his-emotional-retirement-and-headline-making-intro-to-the-queen)  `<sub>news · lastmod 2026-12-04</sub>`
 
 ## 🔄 本轮更新纪录
 
-- 本轮无 lastmod 变新的条目
+- [entomologist takes title for most insect tattoos after prior champion says he hates bugs](https://www.guinnessworldrecords.com/news/2026/12/entomologist-takes-title-for-most-insect-tattoos-after-prior-champion-says-he-hates-bugs)  `<sub>news · lastmod 2026-12-07</sub>`
