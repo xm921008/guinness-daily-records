@@ -1,35 +1,26 @@
 {
-  "date_bj": "2026-12-08",
+  "date_bj": "2026-12-09",
   "is_baseline": false,
-  "total": 10786,
+  "total": 10788,
   "new_count": 2,
-  "updated_count": 1,
+  "updated_count": 0,
   "new_records": [
     {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/6-triathlons-6-continents-65-hours-brazilian-athlete-breaks-incredible-ironman-record",
-      "title": "6 triathlons 6 continents 65 hours brazilian athlete breaks incredible ironman record",
-      "lastmod": "2026-12-07T18:01:37.9460000Z",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/roblox-players-build-a-better-world-with-the-tallest-gratitude-tower",
+      "title": "roblox players build a better world with the tallest gratitude tower",
+      "lastmod": "2026-12-08T12:37:42.3430000Z",
       "year": 2026,
       "kind": "news",
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-09"
     },
     {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/boxer-tony-jeffries-on-his-emotional-retirement-and-headline-making-intro-to-the-queen",
-      "title": "boxer tony jeffries on his emotional retirement and headline making intro to the queen",
-      "lastmod": "2026-12-04T14:10:16.7880000Z",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/italian-mans-collection-of-24000-sugar-packets-brings-back-fond-memories-of-his-travels",
+      "title": "italian mans collection of 24000 sugar packets brings back fond memories of his travels",
+      "lastmod": "2026-12-07T12:56:13.0680000Z",
       "year": 2026,
       "kind": "news",
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-09"
     }
   ],
-  "updated_records": [
-    {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/entomologist-takes-title-for-most-insect-tattoos-after-prior-champion-says-he-hates-bugs",
-      "title": "entomologist takes title for most insect tattoos after prior champion says he hates bugs",
-      "lastmod": "2026-12-07T11:28:33.7630000Z",
-      "year": 2026,
-      "kind": "news",
-      "prev_lastmod": "2026-12-03T17:33:37.4700000Z"
-    }
-  ]
+  "updated_records": []
 }
