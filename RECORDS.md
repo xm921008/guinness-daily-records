@@ -1,9 +1,10 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10790 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10791 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
+| [buzzer beater speedcuber solves puzzle in less than 15 sec while dribbling basketball](https://www.guinnessworldrecords.com/news/2025/12/buzzer-beater-speedcuber-solves-puzzle-in-less-than-15-sec-while-dribbling-basketball) | news | 2025 | 2026-12-09 |
 | [6 triathlons 6 continents 65 hours brazilian athlete breaks incredible ironman record](https://www.guinnessworldrecords.com/news/2026/12/6-triathlons-6-continents-65-hours-brazilian-athlete-breaks-incredible-ironman-record) | news | 2026 | 2026-12-09 |
 | [knives are easier to juggle on a skateboard than balls explains two time record holder](https://www.guinnessworldrecords.com/news/2026/12/knives-are-easier-to-juggle-on-a-skateboard-than-balls-explains-two-time-record-holder) | news | 2026 | 2026-12-09 |
 | [roblox players build a better world with the tallest gratitude tower](https://www.guinnessworldrecords.com/news/2026/12/roblox-players-build-a-better-world-with-the-tallest-gratitude-tower) | news | 2026 | 2026-12-08 |
@@ -2003,4 +2004,3 @@
 | [oldest giant panda triplets celebrate 10th birthday with bamboo cake](https://www.guinnessworldrecords.com/news/2024/7/oldest-giant-panda-triplets-celebrate-10th-birthday-with-bamboo-cake.html) | news | 2024 | 2024-07-31 |
 | [oldest giant panda triplets celebrate 10th birthday with bamboo cake](https://www.guinnessworldrecords.com/news/2024/7/oldest-giant-panda-triplets-celebrate-10th-birthday-with-bamboo-cake) | news | 2024 | 2024-07-31 |
 | [italian man pulls three planes while walking on his hands in remarkable feat of strength](https://www.guinnessworldrecords.com/news/commercial/2024/7/italian-man-pulls-three-planes-while-walking-on-his-hands-in-remarkable-feat-of-strength.html) | news | 2024 | 2024-07-31 |
-| [magician breaks illusions record to highlight beauty of magic tricks](https://www.guinnessworldrecords.com/news/2024/7/magician-breaks-illusions-record-to-highlight-beauty-of-magic-tricks.html) | news | 2024 | 2024-07-30 |

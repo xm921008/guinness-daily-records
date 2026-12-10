@@ -1,15 +1,14 @@
 # 吉尼斯世界纪录 · 新增动态
 
-- 检测时间（北京时间）：2026-12-10 08:20:03
+- 检测时间（北京时间）：2026-12-10 10:20:06
 - 数据源：吉尼斯世界纪录官网 sitemap（官方站点公开数据）
-- 本轮新增：**2** 条；本轮更新：**1** 条
-- 纪录库累计：**10790** 条
+- 本轮新增：**1** 条；本轮更新：**0** 条
+- 纪录库累计：**10791** 条
 
 ## 🆕 本轮新增纪录
 
-- [knives are easier to juggle on a skateboard than balls explains two time record holder](https://www.guinnessworldrecords.com/news/2026/12/knives-are-easier-to-juggle-on-a-skateboard-than-balls-explains-two-time-record-holder)  `<sub>news · lastmod 2026-12-09</sub>`
-- [colombian acrobat reveals secrets behind his three guinness world records titles](https://www.guinnessworldrecords.com/news/2026/12/colombian-acrobat-reveals-secrets-behind-his-three-guinness-world-records-titles)  `<sub>news · lastmod 2026-12-07</sub>`
+- [buzzer beater speedcuber solves puzzle in less than 15 sec while dribbling basketball](https://www.guinnessworldrecords.com/news/2025/12/buzzer-beater-speedcuber-solves-puzzle-in-less-than-15-sec-while-dribbling-basketball)  `<sub>news · lastmod 2026-12-09</sub>`
 
 ## 🔄 本轮更新纪录
 
-- [6 triathlons 6 continents 65 hours brazilian athlete breaks incredible ironman record](https://www.guinnessworldrecords.com/news/2026/12/6-triathlons-6-continents-65-hours-brazilian-athlete-breaks-incredible-ironman-record)  `<sub>news · lastmod 2026-12-09</sub>`
+- 本轮无 lastmod 变新的条目

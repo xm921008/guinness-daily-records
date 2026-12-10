@@ -5,7 +5,7 @@
 <!-- LATEST_START -->
 ## 最新状态（2026-12-10）
 
-- 本轮新增 **2** 条 / 更新 **1** 条，纪录库累计 **10790** 条。
+- 本轮新增 **1** 条 / 更新 **0** 条，纪录库累计 **10791** 条。
 - 详见 [NEW_RECORDS.md](NEW_RECORDS.md) 与 [RECORDS.md](RECORDS.md)。
 <!-- LATEST_END -->
 

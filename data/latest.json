@@ -1,35 +1,18 @@
 {
   "date_bj": "2026-12-10",
   "is_baseline": false,
-  "total": 10790,
-  "new_count": 2,
-  "updated_count": 1,
+  "total": 10791,
+  "new_count": 1,
+  "updated_count": 0,
   "new_records": [
     {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/knives-are-easier-to-juggle-on-a-skateboard-than-balls-explains-two-time-record-holder",
-      "title": "knives are easier to juggle on a skateboard than balls explains two time record holder",
-      "lastmod": "2026-12-09T09:55:08.8990000Z",
-      "year": 2026,
-      "kind": "news",
-      "first_seen": "2026-12-10"
-    },
-    {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/colombian-acrobat-reveals-secrets-behind-his-three-guinness-world-records-titles",
-      "title": "colombian acrobat reveals secrets behind his three guinness world records titles",
-      "lastmod": "2026-12-07T16:11:55.1040000Z",
-      "year": 2026,
+      "url": "https://www.guinnessworldrecords.com/news/2025/12/buzzer-beater-speedcuber-solves-puzzle-in-less-than-15-sec-while-dribbling-basketball",
+      "title": "buzzer beater speedcuber solves puzzle in less than 15 sec while dribbling basketball",
+      "lastmod": "2026-12-09T15:55:04.8580000Z",
+      "year": 2025,
       "kind": "news",
       "first_seen": "2026-12-10"
     }
   ],
-  "updated_records": [
-    {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/6-triathlons-6-continents-65-hours-brazilian-athlete-breaks-incredible-ironman-record",
-      "title": "6 triathlons 6 continents 65 hours brazilian athlete breaks incredible ironman record",
-      "lastmod": "2026-12-09T10:27:27.1490000Z",
-      "year": 2026,
-      "kind": "news",
-      "prev_lastmod": "2026-12-07T18:01:37.9460000Z"
-    }
-  ]
+  "updated_records": []
 }
