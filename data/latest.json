@@ -1,26 +1,35 @@
 {
-  "date_bj": "2026-12-09",
+  "date_bj": "2026-12-10",
   "is_baseline": false,
-  "total": 10788,
+  "total": 10790,
   "new_count": 2,
-  "updated_count": 0,
+  "updated_count": 1,
   "new_records": [
     {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/roblox-players-build-a-better-world-with-the-tallest-gratitude-tower",
-      "title": "roblox players build a better world with the tallest gratitude tower",
-      "lastmod": "2026-12-08T12:37:42.3430000Z",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/knives-are-easier-to-juggle-on-a-skateboard-than-balls-explains-two-time-record-holder",
+      "title": "knives are easier to juggle on a skateboard than balls explains two time record holder",
+      "lastmod": "2026-12-09T09:55:08.8990000Z",
       "year": 2026,
       "kind": "news",
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-10"
     },
     {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/italian-mans-collection-of-24000-sugar-packets-brings-back-fond-memories-of-his-travels",
-      "title": "italian mans collection of 24000 sugar packets brings back fond memories of his travels",
-      "lastmod": "2026-12-07T12:56:13.0680000Z",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/colombian-acrobat-reveals-secrets-behind-his-three-guinness-world-records-titles",
+      "title": "colombian acrobat reveals secrets behind his three guinness world records titles",
+      "lastmod": "2026-12-07T16:11:55.1040000Z",
       "year": 2026,
       "kind": "news",
-      "first_seen": "2026-12-09"
+      "first_seen": "2026-12-10"
     }
   ],
-  "updated_records": []
+  "updated_records": [
+    {
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/6-triathlons-6-continents-65-hours-brazilian-athlete-breaks-incredible-ironman-record",
+      "title": "6 triathlons 6 continents 65 hours brazilian athlete breaks incredible ironman record",
+      "lastmod": "2026-12-09T10:27:27.1490000Z",
+      "year": 2026,
+      "kind": "news",
+      "prev_lastmod": "2026-12-07T18:01:37.9460000Z"
+    }
+  ]
 }

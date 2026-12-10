@@ -1,11 +1,13 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10788 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10790 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
+| [6 triathlons 6 continents 65 hours brazilian athlete breaks incredible ironman record](https://www.guinnessworldrecords.com/news/2026/12/6-triathlons-6-continents-65-hours-brazilian-athlete-breaks-incredible-ironman-record) | news | 2026 | 2026-12-09 |
+| [knives are easier to juggle on a skateboard than balls explains two time record holder](https://www.guinnessworldrecords.com/news/2026/12/knives-are-easier-to-juggle-on-a-skateboard-than-balls-explains-two-time-record-holder) | news | 2026 | 2026-12-09 |
 | [roblox players build a better world with the tallest gratitude tower](https://www.guinnessworldrecords.com/news/2026/12/roblox-players-build-a-better-world-with-the-tallest-gratitude-tower) | news | 2026 | 2026-12-08 |
-| [6 triathlons 6 continents 65 hours brazilian athlete breaks incredible ironman record](https://www.guinnessworldrecords.com/news/2026/12/6-triathlons-6-continents-65-hours-brazilian-athlete-breaks-incredible-ironman-record) | news | 2026 | 2026-12-07 |
+| [colombian acrobat reveals secrets behind his three guinness world records titles](https://www.guinnessworldrecords.com/news/2026/12/colombian-acrobat-reveals-secrets-behind-his-three-guinness-world-records-titles) | news | 2026 | 2026-12-07 |
 | [italian mans collection of 24000 sugar packets brings back fond memories of his travels](https://www.guinnessworldrecords.com/news/2026/12/italian-mans-collection-of-24000-sugar-packets-brings-back-fond-memories-of-his-travels) | news | 2026 | 2026-12-07 |
 | [entomologist takes title for most insect tattoos after prior champion says he hates bugs](https://www.guinnessworldrecords.com/news/2026/12/entomologist-takes-title-for-most-insect-tattoos-after-prior-champion-says-he-hates-bugs) | news | 2026 | 2026-12-07 |
 | [boxer tony jeffries on his emotional retirement and headline making intro to the queen](https://www.guinnessworldrecords.com/news/2026/12/boxer-tony-jeffries-on-his-emotional-retirement-and-headline-making-intro-to-the-queen) | news | 2026 | 2026-12-04 |
@@ -2002,5 +2004,3 @@
 | [oldest giant panda triplets celebrate 10th birthday with bamboo cake](https://www.guinnessworldrecords.com/news/2024/7/oldest-giant-panda-triplets-celebrate-10th-birthday-with-bamboo-cake) | news | 2024 | 2024-07-31 |
 | [italian man pulls three planes while walking on his hands in remarkable feat of strength](https://www.guinnessworldrecords.com/news/commercial/2024/7/italian-man-pulls-three-planes-while-walking-on-his-hands-in-remarkable-feat-of-strength.html) | news | 2024 | 2024-07-31 |
 | [magician breaks illusions record to highlight beauty of magic tricks](https://www.guinnessworldrecords.com/news/2024/7/magician-breaks-illusions-record-to-highlight-beauty-of-magic-tricks.html) | news | 2024 | 2024-07-30 |
-| [wesley snipes steals hugh jackmans record with shock deadpool wolverine cameo](https://www.guinnessworldrecords.com/news/2024/7/wesley-snipes-steals-hugh-jackmans-record-with-shock-deadpool-wolverine-cameo.html) | news | 2024 | 2024-07-30 |
-| [wesley snipes steals hugh jackmans record with shock deadpool wolverine cameo](https://www.guinnessworldrecords.com/news/2024/7/wesley-snipes-steals-hugh-jackmans-record-with-shock-deadpool-wolverine-cameo) | news | 2024 | 2024-07-30 |
