@@ -1,17 +1,33 @@
 {
-  "date_bj": "2026-12-10",
+  "date_bj": "2026-12-11",
   "is_baseline": false,
-  "total": 10791,
-  "new_count": 1,
+  "total": 10794,
+  "new_count": 3,
   "updated_count": 0,
   "new_records": [
     {
-      "url": "https://www.guinnessworldrecords.com/news/2025/12/buzzer-beater-speedcuber-solves-puzzle-in-less-than-15-sec-while-dribbling-basketball",
-      "title": "buzzer beater speedcuber solves puzzle in less than 15 sec while dribbling basketball",
-      "lastmod": "2026-12-09T15:55:04.8580000Z",
-      "year": 2025,
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/snowflake-bentley-and-the-beauty-of-the-first-snow-crystal-photographs",
+      "title": "snowflake bentley and the beauty of the first snow crystal photographs",
+      "lastmod": "2026-12-10T16:50:26.3020000Z",
+      "year": 2026,
       "kind": "news",
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/111-year-old-missourian-is-recognized-as-the-worlds-oldest-living-twin",
+      "title": "111 year old missourian is recognized as the worlds oldest living twin",
+      "lastmod": "2026-12-10T16:30:50.9900000Z",
+      "year": 2026,
+      "kind": "news",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/star-wars-fan-claims-new-lego-record-by-building-imperial-star-destroyer-at-lightspeed",
+      "title": "star wars fan claims new lego record by building imperial star destroyer at lightspeed",
+      "lastmod": "2026-12-08T14:08:23.3080000Z",
+      "year": 2026,
+      "kind": "news",
+      "first_seen": "2026-12-11"
     }
   ],
   "updated_records": []

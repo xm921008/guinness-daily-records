@@ -1,12 +1,15 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10791 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10794 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
+| [snowflake bentley and the beauty of the first snow crystal photographs](https://www.guinnessworldrecords.com/news/2026/12/snowflake-bentley-and-the-beauty-of-the-first-snow-crystal-photographs) | news | 2026 | 2026-12-10 |
+| [111 year old missourian is recognized as the worlds oldest living twin](https://www.guinnessworldrecords.com/news/2026/12/111-year-old-missourian-is-recognized-as-the-worlds-oldest-living-twin) | news | 2026 | 2026-12-10 |
 | [buzzer beater speedcuber solves puzzle in less than 15 sec while dribbling basketball](https://www.guinnessworldrecords.com/news/2025/12/buzzer-beater-speedcuber-solves-puzzle-in-less-than-15-sec-while-dribbling-basketball) | news | 2025 | 2026-12-09 |
 | [6 triathlons 6 continents 65 hours brazilian athlete breaks incredible ironman record](https://www.guinnessworldrecords.com/news/2026/12/6-triathlons-6-continents-65-hours-brazilian-athlete-breaks-incredible-ironman-record) | news | 2026 | 2026-12-09 |
 | [knives are easier to juggle on a skateboard than balls explains two time record holder](https://www.guinnessworldrecords.com/news/2026/12/knives-are-easier-to-juggle-on-a-skateboard-than-balls-explains-two-time-record-holder) | news | 2026 | 2026-12-09 |
+| [star wars fan claims new lego record by building imperial star destroyer at lightspeed](https://www.guinnessworldrecords.com/news/2026/12/star-wars-fan-claims-new-lego-record-by-building-imperial-star-destroyer-at-lightspeed) | news | 2026 | 2026-12-08 |
 | [roblox players build a better world with the tallest gratitude tower](https://www.guinnessworldrecords.com/news/2026/12/roblox-players-build-a-better-world-with-the-tallest-gratitude-tower) | news | 2026 | 2026-12-08 |
 | [colombian acrobat reveals secrets behind his three guinness world records titles](https://www.guinnessworldrecords.com/news/2026/12/colombian-acrobat-reveals-secrets-behind-his-three-guinness-world-records-titles) | news | 2026 | 2026-12-07 |
 | [italian mans collection of 24000 sugar packets brings back fond memories of his travels](https://www.guinnessworldrecords.com/news/2026/12/italian-mans-collection-of-24000-sugar-packets-brings-back-fond-memories-of-his-travels) | news | 2026 | 2026-12-07 |
@@ -2001,6 +2004,3 @@
 | [is the womens 100 metre world record truly unbreakable](https://www.guinnessworldrecords.com/news/2024/8/is-the-womens-100-metre-world-record-truly-unbreakable.html) | news | 2024 | 2024-08-01 |
 | [is the womens 100 metre world record truly unbreakable](https://www.guinnessworldrecords.com/news/2024/8/is-the-womens-100-metre-world-record-truly-unbreakable) | news | 2024 | 2024-08-01 |
 | [six pack chef breaks nine records with must see speed slicing skills](https://www.guinnessworldrecords.com/news/2024/7/six-pack-chef-breaks-nine-records-with-must-see-speed-slicing-skills.html) | news | 2024 | 2024-08-01 |
-| [oldest giant panda triplets celebrate 10th birthday with bamboo cake](https://www.guinnessworldrecords.com/news/2024/7/oldest-giant-panda-triplets-celebrate-10th-birthday-with-bamboo-cake.html) | news | 2024 | 2024-07-31 |
-| [oldest giant panda triplets celebrate 10th birthday with bamboo cake](https://www.guinnessworldrecords.com/news/2024/7/oldest-giant-panda-triplets-celebrate-10th-birthday-with-bamboo-cake) | news | 2024 | 2024-07-31 |
-| [italian man pulls three planes while walking on his hands in remarkable feat of strength](https://www.guinnessworldrecords.com/news/commercial/2024/7/italian-man-pulls-three-planes-while-walking-on-his-hands-in-remarkable-feat-of-strength.html) | news | 2024 | 2024-07-31 |
