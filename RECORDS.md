@@ -1,11 +1,17 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10794 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10799 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
+| [us woman 116 takes worlds oldest person title for nation for first time in a decade](https://www.guinnessworldrecords.com/news/2026/12/us-woman-116-takes-worlds-oldest-person-title-for-nation-for-first-time-in-a-decade) | news | 2026 | 2026-12-11 |
+| [worlds oldest person ethel caterham dies at age 117 just weeks before christmas](https://www.guinnessworldrecords.com/news/2026/12/worlds-oldest-person-ethel-caterham-dies-at-age-117-just-weeks-before-christmas) | news | 2026 | 2026-12-11 |
+| [111 year old missourian is recognized as the worlds oldest living twin](https://www.guinnessworldrecords.com/news/2026/12/111-year-old-missourian-is-recognized-as-the-worlds-oldest-living-twin) | news | 2026 | 2026-12-11 |
+| [worlds youngest artist has created paintings worth four figures and hes only three](https://www.guinnessworldrecords.com/news/2026/12/worlds-youngest-artist-has-created-paintings-worth-four-figures-and-hes-only-three) | news | 2026 | 2026-12-11 |
+| [best world records of 2026 from huge chocolate sculpture to woman with the longest hair](https://www.guinnessworldrecords.com/news/2026/12/best-world-records-of-2026-from-huge-chocolate-sculpture-to-woman-with-the-longest-hair) | news | 2026 | 2026-12-11 |
+| [a hair raising accomplishment californian breaks record with nearly nine inch arm hair](https://www.guinnessworldrecords.com/news/2026/12/a-hair-raising-accomplishment-californian-breaks-record-with-nearly-nine-inch-arm-hair) | news | 2026 | 2026-12-11 |
+| [all hail pumpking paton british grower beats his own record with giant gourd](https://www.guinnessworldrecords.com/news/2026/10/all-hail-pumpking-paton-british-grower-beats-his-own-record-with-giant-gourd) | news | 2026 | 2026-12-11 |
 | [snowflake bentley and the beauty of the first snow crystal photographs](https://www.guinnessworldrecords.com/news/2026/12/snowflake-bentley-and-the-beauty-of-the-first-snow-crystal-photographs) | news | 2026 | 2026-12-10 |
-| [111 year old missourian is recognized as the worlds oldest living twin](https://www.guinnessworldrecords.com/news/2026/12/111-year-old-missourian-is-recognized-as-the-worlds-oldest-living-twin) | news | 2026 | 2026-12-10 |
 | [buzzer beater speedcuber solves puzzle in less than 15 sec while dribbling basketball](https://www.guinnessworldrecords.com/news/2025/12/buzzer-beater-speedcuber-solves-puzzle-in-less-than-15-sec-while-dribbling-basketball) | news | 2025 | 2026-12-09 |
 | [6 triathlons 6 continents 65 hours brazilian athlete breaks incredible ironman record](https://www.guinnessworldrecords.com/news/2026/12/6-triathlons-6-continents-65-hours-brazilian-athlete-breaks-incredible-ironman-record) | news | 2026 | 2026-12-09 |
 | [knives are easier to juggle on a skateboard than balls explains two time record holder](https://www.guinnessworldrecords.com/news/2026/12/knives-are-easier-to-juggle-on-a-skateboard-than-balls-explains-two-time-record-holder) | news | 2026 | 2026-12-09 |
@@ -141,7 +147,6 @@
 | [david rush teams up with daughter after she asks daddy can i have a world record](https://www.guinnessworldrecords.com/news/2026/10/david-rush-teams-up-with-daughter-after-she-asks-daddy-can-i-have-a-world-record) | news | 2026 | 2026-10-08 |
 | [mountain bike rider who dreams of going pro breaks vertical drop record](https://www.guinnessworldrecords.com/news/2026/10/mountain-bike-rider-who-dreams-of-going-pro-breaks-vertical-drop-record) | news | 2026 | 2026-10-08 |
 | [from tetris to tenzing... must see movies inspired by real life record breakers](https://www.guinnessworldrecords.com/news/2026/10/from-tetris-to-tenzing...-must-see-movies-inspired-by-real-life-record-breakers) | news | 2026 | 2026-10-08 |
-| [all hail pumpking paton british grower beats his own record with giant gourd](https://www.guinnessworldrecords.com/news/2026/10/all-hail-pumpking-paton-british-grower-beats-his-own-record-with-giant-gourd) | news | 2026 | 2026-10-07 |
 | [arsenal star max dowman tops the class in the all new gwr football edition 2027](https://www.guinnessworldrecords.com/news/2026/10/arsenal-star-max-dowman-tops-the-class-in-the-all-new-gwr-football-edition-2027) | news | 2026 | 2026-10-07 |
 | [roar some 804 people in dinosaur costumes smash record and reduce a town to tears](https://www.guinnessworldrecords.com/news/2026/10/roar-some-804-people-in-dinosaur-costumes-smash-record-and-reduce-a-town-to-tears) | news | 2026 | 2026-10-07 |
 | [hot property swiss grower breaks own record with chilli longer than a rolling pin](https://www.guinnessworldrecords.com/news/2026/8/hot-property-swiss-grower-breaks-own-record-with-chilli-longer-than-a-rolling-pin) | news | 2026 | 2026-10-06 |
@@ -1999,8 +2004,3 @@
 | [usa man shatters chest to ground push up record with 1246 in an hour](https://www.guinnessworldrecords.com/news/2024/8/usa-man-shatters-chest-to-ground-push-up-record-with-1246-in-an-hour) | news | 2024 | 2024-08-08 |
 | [us veteran who lost leg in afghanistan runs 100 mile race in record time](https://www.guinnessworldrecords.com/news/2024/8/us-veteran-who-lost-leg-in-afghanistan-runs-100-mile-race-in-record-time) | news | 2024 | 2024-08-07 |
 | [worlds oldest fencer 90 relishes the overwhelming fight against younger men](https://www.guinnessworldrecords.com/news/2024/8/worlds-oldest-fencer-90-relishes-the-overwhelming-fight-against-younger-men.html) | news | 2024 | 2024-08-02 |
-| [worlds oldest fencer 90 relishes the overwhelming fight against younger men](https://www.guinnessworldrecords.com/news/2024/8/worlds-oldest-fencer-90-relishes-the-overwhelming-fight-against-younger-men) | news | 2024 | 2024-08-02 |
-| [pokemon fans catch em all as they donate trading cards to break record together](https://www.guinnessworldrecords.com/news/commercial/2024/8/pokemon-fans-catch-em-all-as-they-donate-trading-cards-to-break-record-together.html) | news | 2024 | 2024-08-02 |
-| [is the womens 100 metre world record truly unbreakable](https://www.guinnessworldrecords.com/news/2024/8/is-the-womens-100-metre-world-record-truly-unbreakable.html) | news | 2024 | 2024-08-01 |
-| [is the womens 100 metre world record truly unbreakable](https://www.guinnessworldrecords.com/news/2024/8/is-the-womens-100-metre-world-record-truly-unbreakable) | news | 2024 | 2024-08-01 |
-| [six pack chef breaks nine records with must see speed slicing skills](https://www.guinnessworldrecords.com/news/2024/7/six-pack-chef-breaks-nine-records-with-must-see-speed-slicing-skills.html) | news | 2024 | 2024-08-01 |

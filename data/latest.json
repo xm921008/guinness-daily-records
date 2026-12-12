@@ -1,34 +1,67 @@
 {
-  "date_bj": "2026-12-11",
+  "date_bj": "2026-12-12",
   "is_baseline": false,
-  "total": 10794,
-  "new_count": 3,
-  "updated_count": 0,
+  "total": 10799,
+  "new_count": 5,
+  "updated_count": 2,
   "new_records": [
     {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/snowflake-bentley-and-the-beauty-of-the-first-snow-crystal-photographs",
-      "title": "snowflake bentley and the beauty of the first snow crystal photographs",
-      "lastmod": "2026-12-10T16:50:26.3020000Z",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/us-woman-116-takes-worlds-oldest-person-title-for-nation-for-first-time-in-a-decade",
+      "title": "us woman 116 takes worlds oldest person title for nation for first time in a decade",
+      "lastmod": "2026-12-11T16:54:37.4660000Z",
       "year": 2026,
       "kind": "news",
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-12"
     },
+    {
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/worlds-oldest-person-ethel-caterham-dies-at-age-117-just-weeks-before-christmas",
+      "title": "worlds oldest person ethel caterham dies at age 117 just weeks before christmas",
+      "lastmod": "2026-12-11T16:21:47.1460000Z",
+      "year": 2026,
+      "kind": "news",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/worlds-youngest-artist-has-created-paintings-worth-four-figures-and-hes-only-three",
+      "title": "worlds youngest artist has created paintings worth four figures and hes only three",
+      "lastmod": "2026-12-11T14:15:10.1270000Z",
+      "year": 2026,
+      "kind": "news",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/best-world-records-of-2026-from-huge-chocolate-sculpture-to-woman-with-the-longest-hair",
+      "title": "best world records of 2026 from huge chocolate sculpture to woman with the longest hair",
+      "lastmod": "2026-12-11T12:18:42.0870000Z",
+      "year": 2026,
+      "kind": "news",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/a-hair-raising-accomplishment-californian-breaks-record-with-nearly-nine-inch-arm-hair",
+      "title": "a hair raising accomplishment californian breaks record with nearly nine inch arm hair",
+      "lastmod": "2026-12-11T11:56:43.6740000Z",
+      "year": 2026,
+      "kind": "news",
+      "first_seen": "2026-12-12"
+    }
+  ],
+  "updated_records": [
     {
       "url": "https://www.guinnessworldrecords.com/news/2026/12/111-year-old-missourian-is-recognized-as-the-worlds-oldest-living-twin",
       "title": "111 year old missourian is recognized as the worlds oldest living twin",
-      "lastmod": "2026-12-10T16:30:50.9900000Z",
+      "lastmod": "2026-12-11T14:22:08.6250000Z",
       "year": 2026,
       "kind": "news",
-      "first_seen": "2026-12-11"
+      "prev_lastmod": "2026-12-10T16:30:50.9900000Z"
     },
     {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/star-wars-fan-claims-new-lego-record-by-building-imperial-star-destroyer-at-lightspeed",
-      "title": "star wars fan claims new lego record by building imperial star destroyer at lightspeed",
-      "lastmod": "2026-12-08T14:08:23.3080000Z",
+      "url": "https://www.guinnessworldrecords.com/news/2026/10/all-hail-pumpking-paton-british-grower-beats-his-own-record-with-giant-gourd",
+      "title": "all hail pumpking paton british grower beats his own record with giant gourd",
+      "lastmod": "2026-12-11T01:23:35.5630000Z",
       "year": 2026,
       "kind": "news",
-      "first_seen": "2026-12-11"
+      "prev_lastmod": "2026-10-07T16:21:40.1820000Z"
     }
-  ],
-  "updated_records": []
+  ]
 }
