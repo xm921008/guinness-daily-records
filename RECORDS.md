@@ -1,9 +1,11 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10799 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10802 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
+| [indian artist unveils aspirin sized ship in a bottle taking the title as tiniest ever](https://www.guinnessworldrecords.com/news/2026/12/indian-artist-unveils-aspirin-sized-ship-in-a-bottle-taking-the-title-as-tiniest-ever) | news | 2026 | 2026-12-14 |
+| [siblings cross canada to visit 10 animal cafes in one day bonding by breaking a record](https://www.guinnessworldrecords.com/news/2026/12/siblings-cross-canada-to-visit-10-animal-cafes-in-one-day-bonding-by-breaking-a-record) | news | 2026 | 2026-12-14 |
 | [us woman 116 takes worlds oldest person title for nation for first time in a decade](https://www.guinnessworldrecords.com/news/2026/12/us-woman-116-takes-worlds-oldest-person-title-for-nation-for-first-time-in-a-decade) | news | 2026 | 2026-12-11 |
 | [worlds oldest person ethel caterham dies at age 117 just weeks before christmas](https://www.guinnessworldrecords.com/news/2026/12/worlds-oldest-person-ethel-caterham-dies-at-age-117-just-weeks-before-christmas) | news | 2026 | 2026-12-11 |
 | [111 year old missourian is recognized as the worlds oldest living twin](https://www.guinnessworldrecords.com/news/2026/12/111-year-old-missourian-is-recognized-as-the-worlds-oldest-living-twin) | news | 2026 | 2026-12-11 |
@@ -12,6 +14,7 @@
 | [a hair raising accomplishment californian breaks record with nearly nine inch arm hair](https://www.guinnessworldrecords.com/news/2026/12/a-hair-raising-accomplishment-californian-breaks-record-with-nearly-nine-inch-arm-hair) | news | 2026 | 2026-12-11 |
 | [all hail pumpking paton british grower beats his own record with giant gourd](https://www.guinnessworldrecords.com/news/2026/10/all-hail-pumpking-paton-british-grower-beats-his-own-record-with-giant-gourd) | news | 2026 | 2026-12-11 |
 | [snowflake bentley and the beauty of the first snow crystal photographs](https://www.guinnessworldrecords.com/news/2026/12/snowflake-bentley-and-the-beauty-of-the-first-snow-crystal-photographs) | news | 2026 | 2026-12-10 |
+| [the chases paul sinha from nerdy kid who loved guinness world records to tv quizzer](https://www.guinnessworldrecords.com/news/2026/12/the-chases-paul-sinha-from-nerdy-kid-who-loved-guinness-world-records-to-tv-quizzer) | news | 2026 | 2026-12-10 |
 | [buzzer beater speedcuber solves puzzle in less than 15 sec while dribbling basketball](https://www.guinnessworldrecords.com/news/2025/12/buzzer-beater-speedcuber-solves-puzzle-in-less-than-15-sec-while-dribbling-basketball) | news | 2025 | 2026-12-09 |
 | [6 triathlons 6 continents 65 hours brazilian athlete breaks incredible ironman record](https://www.guinnessworldrecords.com/news/2026/12/6-triathlons-6-continents-65-hours-brazilian-athlete-breaks-incredible-ironman-record) | news | 2026 | 2026-12-09 |
 | [knives are easier to juggle on a skateboard than balls explains two time record holder](https://www.guinnessworldrecords.com/news/2026/12/knives-are-easier-to-juggle-on-a-skateboard-than-balls-explains-two-time-record-holder) | news | 2026 | 2026-12-09 |
@@ -2001,6 +2004,3 @@
 | [six pack chef breaks nine records with must see speed slicing skills](https://www.guinnessworldrecords.com/news/2024/7/six-pack-chef-breaks-nine-records-with-must-see-speed-slicing-skills) | news | 2024 | 2024-08-12 |
 | [meet apollo the record breaking tiktok parrot with the intelligence of a human toddler](https://www.guinnessworldrecords.com/news/2024/8/meet-apollo-the-record-breaking-tiktok-parrot-with-the-intelligence-of-a-human-toddler) | news | 2024 | 2024-08-12 |
 | [2 060 young mormons participate in largest speed dating event ever](https://www.guinnessworldrecords.com/news/2024/8/2-060-young-mormons-participate-in-largest-speed-dating-event-ever) | news | 2024 | 2024-08-09 |
-| [usa man shatters chest to ground push up record with 1246 in an hour](https://www.guinnessworldrecords.com/news/2024/8/usa-man-shatters-chest-to-ground-push-up-record-with-1246-in-an-hour) | news | 2024 | 2024-08-08 |
-| [us veteran who lost leg in afghanistan runs 100 mile race in record time](https://www.guinnessworldrecords.com/news/2024/8/us-veteran-who-lost-leg-in-afghanistan-runs-100-mile-race-in-record-time) | news | 2024 | 2024-08-07 |
-| [worlds oldest fencer 90 relishes the overwhelming fight against younger men](https://www.guinnessworldrecords.com/news/2024/8/worlds-oldest-fencer-90-relishes-the-overwhelming-fight-against-younger-men.html) | news | 2024 | 2024-08-02 |
