@@ -1,33 +1,25 @@
 {
-  "date_bj": "2026-12-15",
+  "date_bj": "2026-12-16",
   "is_baseline": false,
-  "total": 10802,
-  "new_count": 3,
+  "total": 10804,
+  "new_count": 2,
   "updated_count": 0,
   "new_records": [
     {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/indian-artist-unveils-aspirin-sized-ship-in-a-bottle-taking-the-title-as-tiniest-ever",
-      "title": "indian artist unveils aspirin sized ship in a bottle taking the title as tiniest ever",
-      "lastmod": "2026-12-14T17:28:16.6390000Z",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/american-pez-head-breaks-his-own-record-with-collection-of-7000-candy-dispensers",
+      "title": "american pez head breaks his own record with collection of 7000 candy dispensers",
+      "lastmod": "2026-12-15T15:52:18.2900000Z",
       "year": 2026,
       "kind": "news",
-      "first_seen": "2026-12-15"
+      "first_seen": "2026-12-16"
     },
     {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/siblings-cross-canada-to-visit-10-animal-cafes-in-one-day-bonding-by-breaking-a-record",
-      "title": "siblings cross canada to visit 10 animal cafes in one day bonding by breaking a record",
-      "lastmod": "2026-12-14T17:04:02.0140000Z",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/msc-cruises-captain-and-crew-go-sliding-into-the-record-books-as-they-claim-title-at-sea",
+      "title": "msc cruises captain and crew go sliding into the record books as they claim title at sea",
+      "lastmod": "2026-12-11T15:57:02.7490000Z",
       "year": 2026,
       "kind": "news",
-      "first_seen": "2026-12-15"
-    },
-    {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/the-chases-paul-sinha-from-nerdy-kid-who-loved-guinness-world-records-to-tv-quizzer",
-      "title": "the chases paul sinha from nerdy kid who loved guinness world records to tv quizzer",
-      "lastmod": "2026-12-10T15:57:50.5080000Z",
-      "year": 2026,
-      "kind": "news",
-      "first_seen": "2026-12-15"
+      "first_seen": "2026-12-16"
     }
   ],
   "updated_records": []
