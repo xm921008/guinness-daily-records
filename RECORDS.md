@@ -1,16 +1,18 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10804 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10806 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
-| [american pez head breaks his own record with collection of 7000 candy dispensers](https://www.guinnessworldrecords.com/news/2026/12/american-pez-head-breaks-his-own-record-with-collection-of-7000-candy-dispensers) | news | 2026 | 2026-12-15 |
+| [american collector breaks her own rubber duck record with 12000 items in quack stack](https://www.guinnessworldrecords.com/news/2026/12/american-collector-breaks-her-own-rubber-duck-record-with-12000-items-in-quack-stack) | news | 2026 | 2026-12-16 |
+| [111 year old missourian is recognized as the worlds oldest living twin](https://www.guinnessworldrecords.com/news/2026/12/111-year-old-missourian-is-recognized-as-the-worlds-oldest-living-twin) | news | 2026 | 2026-12-16 |
+| [these are the best world records set by kids in 2026](https://www.guinnessworldrecords.com/news/2026/12/these-are-the-best-world-records-set-by-kids-in-2026) | news | 2026 | 2026-12-16 |
+| [american pez head breaks his own record with collection of 7000 candy dispensers](https://www.guinnessworldrecords.com/news/2026/12/american-pez-head-breaks-his-own-record-with-collection-of-7000-candy-dispensers) | news | 2026 | 2026-12-16 |
 | [indian artist unveils aspirin sized ship in a bottle taking the title as tiniest ever](https://www.guinnessworldrecords.com/news/2026/12/indian-artist-unveils-aspirin-sized-ship-in-a-bottle-taking-the-title-as-tiniest-ever) | news | 2026 | 2026-12-14 |
 | [siblings cross canada to visit 10 animal cafes in one day bonding by breaking a record](https://www.guinnessworldrecords.com/news/2026/12/siblings-cross-canada-to-visit-10-animal-cafes-in-one-day-bonding-by-breaking-a-record) | news | 2026 | 2026-12-14 |
 | [us woman 116 takes worlds oldest person title for nation for first time in a decade](https://www.guinnessworldrecords.com/news/2026/12/us-woman-116-takes-worlds-oldest-person-title-for-nation-for-first-time-in-a-decade) | news | 2026 | 2026-12-11 |
 | [worlds oldest person ethel caterham dies at age 117 just weeks before christmas](https://www.guinnessworldrecords.com/news/2026/12/worlds-oldest-person-ethel-caterham-dies-at-age-117-just-weeks-before-christmas) | news | 2026 | 2026-12-11 |
 | [msc cruises captain and crew go sliding into the record books as they claim title at sea](https://www.guinnessworldrecords.com/news/2026/12/msc-cruises-captain-and-crew-go-sliding-into-the-record-books-as-they-claim-title-at-sea) | news | 2026 | 2026-12-11 |
-| [111 year old missourian is recognized as the worlds oldest living twin](https://www.guinnessworldrecords.com/news/2026/12/111-year-old-missourian-is-recognized-as-the-worlds-oldest-living-twin) | news | 2026 | 2026-12-11 |
 | [worlds youngest artist has created paintings worth four figures and hes only three](https://www.guinnessworldrecords.com/news/2026/12/worlds-youngest-artist-has-created-paintings-worth-four-figures-and-hes-only-three) | news | 2026 | 2026-12-11 |
 | [best world records of 2026 from huge chocolate sculpture to woman with the longest hair](https://www.guinnessworldrecords.com/news/2026/12/best-world-records-of-2026-from-huge-chocolate-sculpture-to-woman-with-the-longest-hair) | news | 2026 | 2026-12-11 |
 | [a hair raising accomplishment californian breaks record with nearly nine inch arm hair](https://www.guinnessworldrecords.com/news/2026/12/a-hair-raising-accomplishment-californian-breaks-record-with-nearly-nine-inch-arm-hair) | news | 2026 | 2026-12-11 |
@@ -2002,5 +2004,3 @@
 | [whats the limit to how long a human can stay awake 733188](https://www.guinnessworldrecords.com/news/2023/1/whats-the-limit-to-how-long-a-human-can-stay-awake-733188) | news | 2023 | 2024-08-15 |
 | [nigerian foodie visits 150 fast food restaurants 24 hours to smash record](https://www.guinnessworldrecords.com/news/2024/8/nigerian-foodie-visits-150-fast-food-restaurants-24-hours-to-smash-record) | news | 2024 | 2024-08-14 |
 | [one piece cements legendary status as 300th dvd release breaks record](https://www.guinnessworldrecords.com/news/2024/8/one-piece-cements-legendary-status-as-300th-dvd-release-breaks-record) | news | 2024 | 2024-08-13 |
-| [2 year old girl who sings in space language becomes youngest artist to release an album](https://www.guinnessworldrecords.com/news/2024/8/2-year-old-girl-who-sings-in-space-language-becomes-youngest-artist-to-release-an-album) | news | 2024 | 2024-08-13 |
-| [six pack chef breaks nine records with must see speed slicing skills](https://www.guinnessworldrecords.com/news/2024/7/six-pack-chef-breaks-nine-records-with-must-see-speed-slicing-skills) | news | 2024 | 2024-08-12 |
