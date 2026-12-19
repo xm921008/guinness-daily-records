@@ -1,14 +1,17 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10808 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10810 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
+| [how the scientific marvel of the first electric christmas tree lights stunned victorians](https://www.guinnessworldrecords.com/news/2026/12/how-the-scientific-marvel-of-the-first-electric-christmas-tree-lights-stunned-victorians) | news | 2026 | 2026-12-18 |
+| [burj khalifa could lose tallest building status to rival jeddah tower 762759](https://www.guinnessworldrecords.com/news/2024/01/burj-khalifa-could-lose-tallest-building-status-to-rival-jeddah-tower-762759) | news | 2024 | 2026-12-18 |
+| [ready for avengers doomsday marvel fan wins collection record with 4800 doom items](https://www.guinnessworldrecords.com/news/2026/12/ready-for-avengers-doomsday-marvel-fan-wins-collection-record-with-4800-doom-items) | news | 2026 | 2026-12-18 |
 | [american collector breaks her own rubber duck record with 12000 items in quack stack](https://www.guinnessworldrecords.com/news/2026/12/american-collector-breaks-her-own-rubber-duck-record-with-12000-items-in-quack-stack) | news | 2026 | 2026-12-17 |
 | [111 year old missourian is recognized as the worlds oldest living twin](https://www.guinnessworldrecords.com/news/2026/12/111-year-old-missourian-is-recognized-as-the-worlds-oldest-living-twin) | news | 2026 | 2026-12-16 |
 | [these are the best world records set by kids in 2026](https://www.guinnessworldrecords.com/news/2026/12/these-are-the-best-world-records-set-by-kids-in-2026) | news | 2026 | 2026-12-16 |
 | [american pez head breaks his own record with collection of 7000 candy dispensers](https://www.guinnessworldrecords.com/news/2026/12/american-pez-head-breaks-his-own-record-with-collection-of-7000-candy-dispensers) | news | 2026 | 2026-12-16 |
-| [how the scientific marvel of the first electric christmas tree lights stunned victorians](https://www.guinnessworldrecords.com/news/2026/12/how-the-scientific-marvel-of-the-first-electric-christmas-tree-lights-stunned-victorians) | news | 2026 | 2026-12-15 |
+| [instagram star donut is officially the loudest cat in the world after record meow](https://www.guinnessworldrecords.com/news/2026/12/instagram-star-donut-is-officially-the-loudest-cat-in-the-world-after-record-meow) | news | 2026 | 2026-12-15 |
 | [american comedian climbs kilimanjaro to break record with comedy in the clouds set](https://www.guinnessworldrecords.com/news/2026/12/american-comedian-climbs-kilimanjaro-to-break-record-with-comedy-in-the-clouds-set) | news | 2026 | 2026-12-15 |
 | [indian artist unveils aspirin sized ship in a bottle taking the title as tiniest ever](https://www.guinnessworldrecords.com/news/2026/12/indian-artist-unveils-aspirin-sized-ship-in-a-bottle-taking-the-title-as-tiniest-ever) | news | 2026 | 2026-12-14 |
 | [siblings cross canada to visit 10 animal cafes in one day bonding by breaking a record](https://www.guinnessworldrecords.com/news/2026/12/siblings-cross-canada-to-visit-10-animal-cafes-in-one-day-bonding-by-breaking-a-record) | news | 2026 | 2026-12-14 |
@@ -2001,6 +2004,3 @@
 | [scummy mummies scale everest for record breaking comedy gig with a stunning view 753174](https://www.guinnessworldrecords.com/news/2023/6/scummy-mummies-scale-everest-for-record-breaking-comedy-gig-with-a-stunning-view-753174) | news | 2023 | 2024-08-19 |
 | [skateboarding star jamie griffin smashes records as pros go head to head 740656](https://www.guinnessworldrecords.com/news/2023/3/skateboarding-star-jamie-griffin-smashes-records-as-pros-go-head-to-head-740656) | news | 2023 | 2024-08-19 |
 | [how the worlds most premature twins have defied the odds to celebrate their fir](https://www.guinnessworldrecords.com/news/2019/11/how-the-worlds-most-premature-twins-have-defied-the-odds-to-celebrate-their-fir) | news | 2019 | 2024-08-19 |
-| [man jumps 18000 ft off himalayan mountain to do highest ski base jump ever](https://www.guinnessworldrecords.com/news/2024/8/man-jumps-18000-ft-off-himalayan-mountain-to-do-highest-ski-base-jump-ever) | news | 2024 | 2024-08-17 |
-| [texas womans tongue certified as worlds widest at almost 8 cm across](https://www.guinnessworldrecords.com/news/2024/8/texas-womans-tongue-certified-as-worlds-widest-at-almost-8-cm-across) | news | 2024 | 2024-08-15 |
-| [whats the limit to how long a human can stay awake 733188](https://www.guinnessworldrecords.com/news/2023/1/whats-the-limit-to-how-long-a-human-can-stay-awake-733188) | news | 2023 | 2024-08-15 |
