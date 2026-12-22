@@ -1,43 +1,27 @@
 {
-  "date_bj": "2026-12-19",
+  "date_bj": "2026-12-22",
   "is_baseline": false,
-  "total": 10810,
-  "new_count": 2,
-  "updated_count": 2,
+  "total": 10811,
+  "new_count": 1,
+  "updated_count": 1,
   "new_records": [
     {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/ready-for-avengers-doomsday-marvel-fan-wins-collection-record-with-4800-doom-items",
-      "title": "ready for avengers doomsday marvel fan wins collection record with 4800 doom items",
-      "lastmod": "2026-12-18T10:41:33.6130000Z",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/cornflakes-fake-snow-and-its-a-wonderful-life-how-the-holiday-classic-broke-a-record",
+      "title": "cornflakes fake snow and its a wonderful life how the holiday classic broke a record",
+      "lastmod": "2026-12-21T21:44:51.3230000Z",
       "year": 2026,
       "kind": "news",
-      "first_seen": "2026-12-19"
-    },
-    {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/instagram-star-donut-is-officially-the-loudest-cat-in-the-world-after-record-meow",
-      "title": "instagram star donut is officially the loudest cat in the world after record meow",
-      "lastmod": "2026-12-15T14:55:18.9410000Z",
-      "year": 2026,
-      "kind": "news",
-      "first_seen": "2026-12-19"
+      "first_seen": "2026-12-22"
     }
   ],
   "updated_records": [
     {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/how-the-scientific-marvel-of-the-first-electric-christmas-tree-lights-stunned-victorians",
-      "title": "how the scientific marvel of the first electric christmas tree lights stunned victorians",
-      "lastmod": "2026-12-18T16:13:56.6660000Z",
+      "url": "https://www.guinnessworldrecords.com/news/2026/11/why-the-worlds-tallest-christmas-tree-needed-its-own-aircraft-warning-lights",
+      "title": "why the worlds tallest christmas tree needed its own aircraft warning lights",
+      "lastmod": "2026-12-21T18:39:34.4320000Z",
       "year": 2026,
       "kind": "news",
-      "prev_lastmod": "2026-12-15T17:40:12.5270000Z"
-    },
-    {
-      "url": "https://www.guinnessworldrecords.com/news/2024/01/burj-khalifa-could-lose-tallest-building-status-to-rival-jeddah-tower-762759",
-      "title": "burj khalifa could lose tallest building status to rival jeddah tower 762759",
-      "lastmod": "2026-12-18T13:09:59.3480000Z",
-      "year": 2024,
-      "kind": "news",
-      "prev_lastmod": "2024-01-16T10:05:12.0910000Z"
+      "prev_lastmod": "2026-12-01T10:47:17.0220000Z"
     }
   ]
 }
