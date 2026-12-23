@@ -1,11 +1,12 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10811 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10812 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
 | [cornflakes fake snow and its a wonderful life how the holiday classic broke a record](https://www.guinnessworldrecords.com/news/2026/12/cornflakes-fake-snow-and-its-a-wonderful-life-how-the-holiday-classic-broke-a-record) | news | 2026 | 2026-12-21 |
 | [why the worlds tallest christmas tree needed its own aircraft warning lights](https://www.guinnessworldrecords.com/news/2026/11/why-the-worlds-tallest-christmas-tree-needed-its-own-aircraft-warning-lights) | news | 2026 | 2026-12-21 |
+| [best music world records of 2026 spotify streams stadium shows and a slimy music video](https://www.guinnessworldrecords.com/news/2026/12/best-music-world-records-of-2026-spotify-streams-stadium-shows-and-a-slimy-music-video) | news | 2026 | 2026-12-21 |
 | [how the scientific marvel of the first electric christmas tree lights stunned victorians](https://www.guinnessworldrecords.com/news/2026/12/how-the-scientific-marvel-of-the-first-electric-christmas-tree-lights-stunned-victorians) | news | 2026 | 2026-12-18 |
 | [burj khalifa could lose tallest building status to rival jeddah tower 762759](https://www.guinnessworldrecords.com/news/2024/01/burj-khalifa-could-lose-tallest-building-status-to-rival-jeddah-tower-762759) | news | 2024 | 2026-12-18 |
 | [ready for avengers doomsday marvel fan wins collection record with 4800 doom items](https://www.guinnessworldrecords.com/news/2026/12/ready-for-avengers-doomsday-marvel-fan-wins-collection-record-with-4800-doom-items) | news | 2026 | 2026-12-18 |
@@ -2003,4 +2004,3 @@
 | [super bowl 2022 the records you may have missed 692518](https://www.guinnessworldrecords.com/news/2022/2/super-bowl-2022-the-records-you-may-have-missed-692518) | news | 2022 | 2024-08-19 |
 | [behind the scenes how twin expert dr nancy segals passion helps break records 740390](https://www.guinnessworldrecords.com/news/2023/3/behind-the-scenes-how-twin-expert-dr-nancy-segals-passion-helps-break-records-740390) | news | 2023 | 2024-08-19 |
 | [scummy mummies scale everest for record breaking comedy gig with a stunning view 753174](https://www.guinnessworldrecords.com/news/2023/6/scummy-mummies-scale-everest-for-record-breaking-comedy-gig-with-a-stunning-view-753174) | news | 2023 | 2024-08-19 |
-| [skateboarding star jamie griffin smashes records as pros go head to head 740656](https://www.guinnessworldrecords.com/news/2023/3/skateboarding-star-jamie-griffin-smashes-records-as-pros-go-head-to-head-740656) | news | 2023 | 2024-08-19 |
