@@ -1,9 +1,10 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10812 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10814 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
+| [eight american siblings bond by breaking record as they run ultra marathon together](https://www.guinnessworldrecords.com/news/2026/12/eight-american-siblings-bond-by-breaking-record-as-they-run-ultra-marathon-together) | news | 2026 | 2026-12-23 |
 | [cornflakes fake snow and its a wonderful life how the holiday classic broke a record](https://www.guinnessworldrecords.com/news/2026/12/cornflakes-fake-snow-and-its-a-wonderful-life-how-the-holiday-classic-broke-a-record) | news | 2026 | 2026-12-21 |
 | [why the worlds tallest christmas tree needed its own aircraft warning lights](https://www.guinnessworldrecords.com/news/2026/11/why-the-worlds-tallest-christmas-tree-needed-its-own-aircraft-warning-lights) | news | 2026 | 2026-12-21 |
 | [best music world records of 2026 spotify streams stadium shows and a slimy music video](https://www.guinnessworldrecords.com/news/2026/12/best-music-world-records-of-2026-spotify-streams-stadium-shows-and-a-slimy-music-video) | news | 2026 | 2026-12-21 |
@@ -16,6 +17,7 @@
 | [american pez head breaks his own record with collection of 7000 candy dispensers](https://www.guinnessworldrecords.com/news/2026/12/american-pez-head-breaks-his-own-record-with-collection-of-7000-candy-dispensers) | news | 2026 | 2026-12-16 |
 | [instagram star donut is officially the loudest cat in the world after record meow](https://www.guinnessworldrecords.com/news/2026/12/instagram-star-donut-is-officially-the-loudest-cat-in-the-world-after-record-meow) | news | 2026 | 2026-12-15 |
 | [american comedian climbs kilimanjaro to break record with comedy in the clouds set](https://www.guinnessworldrecords.com/news/2026/12/american-comedian-climbs-kilimanjaro-to-break-record-with-comedy-in-the-clouds-set) | news | 2026 | 2026-12-15 |
+| [british scientists unwrap mistletoes hidden secret a record written in its very dna](https://www.guinnessworldrecords.com/news/2026/12/british-scientists-unwrap-mistletoes-hidden-secret-a-record-written-in-its-very-dna) | news | 2026 | 2026-12-15 |
 | [indian artist unveils aspirin sized ship in a bottle taking the title as tiniest ever](https://www.guinnessworldrecords.com/news/2026/12/indian-artist-unveils-aspirin-sized-ship-in-a-bottle-taking-the-title-as-tiniest-ever) | news | 2026 | 2026-12-14 |
 | [siblings cross canada to visit 10 animal cafes in one day bonding by breaking a record](https://www.guinnessworldrecords.com/news/2026/12/siblings-cross-canada-to-visit-10-animal-cafes-in-one-day-bonding-by-breaking-a-record) | news | 2026 | 2026-12-14 |
 | [us woman 116 takes worlds oldest person title for nation for first time in a decade](https://www.guinnessworldrecords.com/news/2026/12/us-woman-116-takes-worlds-oldest-person-title-for-nation-for-first-time-in-a-decade) | news | 2026 | 2026-12-11 |
@@ -2002,5 +2004,3 @@
 | [gigantic gourd smashes record for worlds heaviest butternut squash 721252](https://www.guinnessworldrecords.com/news/2022/10/gigantic-gourd-smashes-record-for-worlds-heaviest-butternut-squash-721252) | news | 2022 | 2024-08-19 |
 | [nepalese teen confirmed as shortest in the world 705929](https://www.guinnessworldrecords.com/news/2022/5/nepalese-teen-confirmed-as-shortest-in-the-world-705929) | news | 2022 | 2024-08-19 |
 | [super bowl 2022 the records you may have missed 692518](https://www.guinnessworldrecords.com/news/2022/2/super-bowl-2022-the-records-you-may-have-missed-692518) | news | 2022 | 2024-08-19 |
-| [behind the scenes how twin expert dr nancy segals passion helps break records 740390](https://www.guinnessworldrecords.com/news/2023/3/behind-the-scenes-how-twin-expert-dr-nancy-segals-passion-helps-break-records-740390) | news | 2023 | 2024-08-19 |
-| [scummy mummies scale everest for record breaking comedy gig with a stunning view 753174](https://www.guinnessworldrecords.com/news/2023/6/scummy-mummies-scale-everest-for-record-breaking-comedy-gig-with-a-stunning-view-753174) | news | 2023 | 2024-08-19 |
