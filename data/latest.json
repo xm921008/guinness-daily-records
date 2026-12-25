@@ -1,25 +1,17 @@
 {
-  "date_bj": "2026-12-24",
+  "date_bj": "2026-12-25",
   "is_baseline": false,
-  "total": 10814,
-  "new_count": 2,
+  "total": 10815,
+  "new_count": 1,
   "updated_count": 0,
   "new_records": [
     {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/eight-american-siblings-bond-by-breaking-record-as-they-run-ultra-marathon-together",
-      "title": "eight american siblings bond by breaking record as they run ultra marathon together",
-      "lastmod": "2026-12-23T22:16:05.1330000Z",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/best-human-body-records-of-2026-tattoos-teeth-and-embracing-your-true-self",
+      "title": "best human body records of 2026 tattoos teeth and embracing your true self",
+      "lastmod": "2026-12-17T11:15:05.6620000Z",
       "year": 2026,
       "kind": "news",
-      "first_seen": "2026-12-24"
-    },
-    {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/british-scientists-unwrap-mistletoes-hidden-secret-a-record-written-in-its-very-dna",
-      "title": "british scientists unwrap mistletoes hidden secret a record written in its very dna",
-      "lastmod": "2026-12-15T12:22:57.3880000Z",
-      "year": 2026,
-      "kind": "news",
-      "first_seen": "2026-12-24"
+      "first_seen": "2026-12-25"
     }
   ],
   "updated_records": []
