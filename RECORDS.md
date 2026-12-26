@@ -1,6 +1,6 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10815 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10816 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
@@ -10,6 +10,7 @@
 | [best music world records of 2026 spotify streams stadium shows and a slimy music video](https://www.guinnessworldrecords.com/news/2026/12/best-music-world-records-of-2026-spotify-streams-stadium-shows-and-a-slimy-music-video) | news | 2026 | 2026-12-21 |
 | [how the scientific marvel of the first electric christmas tree lights stunned victorians](https://www.guinnessworldrecords.com/news/2026/12/how-the-scientific-marvel-of-the-first-electric-christmas-tree-lights-stunned-victorians) | news | 2026 | 2026-12-18 |
 | [burj khalifa could lose tallest building status to rival jeddah tower 762759](https://www.guinnessworldrecords.com/news/2024/01/burj-khalifa-could-lose-tallest-building-status-to-rival-jeddah-tower-762759) | news | 2024 | 2026-12-18 |
+| [amazing animals who set records in 2026 talented pets and oldest ever of their species](https://www.guinnessworldrecords.com/news/2026/12/amazing-animals-who-set-records-in-2026-talented-pets-and-oldest-ever-of-their-species) | news | 2026 | 2026-12-18 |
 | [ready for avengers doomsday marvel fan wins collection record with 4800 doom items](https://www.guinnessworldrecords.com/news/2026/12/ready-for-avengers-doomsday-marvel-fan-wins-collection-record-with-4800-doom-items) | news | 2026 | 2026-12-18 |
 | [american collector breaks her own rubber duck record with 12000 items in quack stack](https://www.guinnessworldrecords.com/news/2026/12/american-collector-breaks-her-own-rubber-duck-record-with-12000-items-in-quack-stack) | news | 2026 | 2026-12-17 |
 | [best human body records of 2026 tattoos teeth and embracing your true self](https://www.guinnessworldrecords.com/news/2026/12/best-human-body-records-of-2026-tattoos-teeth-and-embracing-your-true-self) | news | 2026 | 2026-12-17 |
@@ -2003,4 +2004,3 @@
 | [british leek confirmed as longest in the world 729205](https://www.guinnessworldrecords.com/news/2022/12/british-leek-confirmed-as-longest-in-the-world-729205) | news | 2022 | 2024-08-19 |
 | [worlds smallest park in portland usa ready for st patricks day 695623](https://www.guinnessworldrecords.com/news/2022/3/worlds-smallest-park-in-portland-usa-ready-for-st-patricks-day-695623) | news | 2022 | 2024-08-19 |
 | [gigantic gourd smashes record for worlds heaviest butternut squash 721252](https://www.guinnessworldrecords.com/news/2022/10/gigantic-gourd-smashes-record-for-worlds-heaviest-butternut-squash-721252) | news | 2022 | 2024-08-19 |
-| [nepalese teen confirmed as shortest in the world 705929](https://www.guinnessworldrecords.com/news/2022/5/nepalese-teen-confirmed-as-shortest-in-the-world-705929) | news | 2022 | 2024-08-19 |
