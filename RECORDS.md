@@ -1,6 +1,6 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10817 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10818 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
@@ -8,6 +8,7 @@
 | [cornflakes fake snow and its a wonderful life how the holiday classic broke a record](https://www.guinnessworldrecords.com/news/2026/12/cornflakes-fake-snow-and-its-a-wonderful-life-how-the-holiday-classic-broke-a-record) | news | 2026 | 2026-12-21 |
 | [why the worlds tallest christmas tree needed its own aircraft warning lights](https://www.guinnessworldrecords.com/news/2026/11/why-the-worlds-tallest-christmas-tree-needed-its-own-aircraft-warning-lights) | news | 2026 | 2026-12-21 |
 | [best music world records of 2026 spotify streams stadium shows and a slimy music video](https://www.guinnessworldrecords.com/news/2026/12/best-music-world-records-of-2026-spotify-streams-stadium-shows-and-a-slimy-music-video) | news | 2026 | 2026-12-21 |
+| [was the largest snowflake ever really as big as a cowboy hat](https://www.guinnessworldrecords.com/news/2026/12/was-the-largest-snowflake-ever-really-as-big-as-a-cowboy-hat) | news | 2026 | 2026-12-18 |
 | [how the scientific marvel of the first electric christmas tree lights stunned victorians](https://www.guinnessworldrecords.com/news/2026/12/how-the-scientific-marvel-of-the-first-electric-christmas-tree-lights-stunned-victorians) | news | 2026 | 2026-12-18 |
 | [burj khalifa could lose tallest building status to rival jeddah tower 762759](https://www.guinnessworldrecords.com/news/2024/01/burj-khalifa-could-lose-tallest-building-status-to-rival-jeddah-tower-762759) | news | 2024 | 2026-12-18 |
 | [amazing animals who set records in 2026 talented pets and oldest ever of their species](https://www.guinnessworldrecords.com/news/2026/12/amazing-animals-who-set-records-in-2026-talented-pets-and-oldest-ever-of-their-species) | news | 2026 | 2026-12-18 |
@@ -2003,4 +2004,3 @@
 | [worlds most premature baby defies sub 1 survival odds to break record 681851](https://www.guinnessworldrecords.com/news/2021/11/worlds-most-premature-baby-defies-sub-1-survival-odds-to-break-record-681851) | news | 2021 | 2024-08-19 |
 | [brit awards 2021 all the records that could be broken tonight 660420](https://www.guinnessworldrecords.com/news/2021/5/brit-awards-2021-all-the-records-that-could-be-broken-tonight-660420) | news | 2021 | 2024-08-19 |
 | [british leek confirmed as longest in the world 729205](https://www.guinnessworldrecords.com/news/2022/12/british-leek-confirmed-as-longest-in-the-world-729205) | news | 2022 | 2024-08-19 |
-| [worlds smallest park in portland usa ready for st patricks day 695623](https://www.guinnessworldrecords.com/news/2022/3/worlds-smallest-park-in-portland-usa-ready-for-st-patricks-day-695623) | news | 2022 | 2024-08-19 |
