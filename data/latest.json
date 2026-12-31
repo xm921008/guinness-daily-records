@@ -1,17 +1,25 @@
 {
-  "date_bj": "2026-12-30",
+  "date_bj": "2026-12-31",
   "is_baseline": false,
-  "total": 10818,
-  "new_count": 1,
+  "total": 10820,
+  "new_count": 2,
   "updated_count": 0,
   "new_records": [
     {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/was-the-largest-snowflake-ever-really-as-big-as-a-cowboy-hat",
-      "title": "was the largest snowflake ever really as big as a cowboy hat",
-      "lastmod": "2026-12-18T16:16:41.8540000Z",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/150000-stone-rains-later-american-wins-collection-record-with-magic-the-gathering-cards",
+      "title": "150000 stone rains later american wins collection record with magic the gathering cards",
+      "lastmod": "2026-12-30T22:41:34.3760000Z",
       "year": 2026,
       "kind": "news",
-      "first_seen": "2026-12-30"
+      "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/you-know-dasher-and-dancer-but-what-about-frosty-read-about-record-breaking-snowmen",
+      "title": "you know dasher and dancer but what about frosty read about record breaking snowmen",
+      "lastmod": "2026-12-30T22:08:52.3600000Z",
+      "year": 2026,
+      "kind": "news",
+      "first_seen": "2026-12-31"
     }
   ],
   "updated_records": []

@@ -1,9 +1,11 @@
 # 吉尼斯世界纪录 · 大全
 
-> 由官网 sitemap 汇总，每日自动更新。共 10818 条（下表展示最近 2000 条，全量见 data/all_records.json）。
+> 由官网 sitemap 汇总，每日自动更新。共 10820 条（下表展示最近 2000 条，全量见 data/all_records.json）。
 
 | 纪录 / 新闻标题 | 类别 | 年份 | lastmod |
 | --- | --- | --- | --- |
+| [150000 stone rains later american wins collection record with magic the gathering cards](https://www.guinnessworldrecords.com/news/2026/12/150000-stone-rains-later-american-wins-collection-record-with-magic-the-gathering-cards) | news | 2026 | 2026-12-30 |
+| [you know dasher and dancer but what about frosty read about record breaking snowmen](https://www.guinnessworldrecords.com/news/2026/12/you-know-dasher-and-dancer-but-what-about-frosty-read-about-record-breaking-snowmen) | news | 2026 | 2026-12-30 |
 | [eight american siblings bond by breaking record as they run ultra marathon together](https://www.guinnessworldrecords.com/news/2026/12/eight-american-siblings-bond-by-breaking-record-as-they-run-ultra-marathon-together) | news | 2026 | 2026-12-23 |
 | [cornflakes fake snow and its a wonderful life how the holiday classic broke a record](https://www.guinnessworldrecords.com/news/2026/12/cornflakes-fake-snow-and-its-a-wonderful-life-how-the-holiday-classic-broke-a-record) | news | 2026 | 2026-12-21 |
 | [why the worlds tallest christmas tree needed its own aircraft warning lights](https://www.guinnessworldrecords.com/news/2026/11/why-the-worlds-tallest-christmas-tree-needed-its-own-aircraft-warning-lights) | news | 2026 | 2026-12-21 |
@@ -2002,5 +2004,3 @@
 | [british 10 year old can answer 196 maths questions correctly in one minute 623223](https://www.guinnessworldrecords.com/news/2020/7/british-10-year-old-can-answer-196-maths-questions-correctly-in-one-minute-623223) | news | 2020 | 2024-08-19 |
 | [guinness world records announces partnership with 2020 scotiabank calgary maratho 610550](https://www.guinnessworldrecords.com/news/2020/2/guinness-world-records-announces-partnership-with-2020-scotiabank-calgary-maratho-610550) | news | 2020 | 2024-08-19 |
 | [worlds most premature baby defies sub 1 survival odds to break record 681851](https://www.guinnessworldrecords.com/news/2021/11/worlds-most-premature-baby-defies-sub-1-survival-odds-to-break-record-681851) | news | 2021 | 2024-08-19 |
-| [brit awards 2021 all the records that could be broken tonight 660420](https://www.guinnessworldrecords.com/news/2021/5/brit-awards-2021-all-the-records-that-could-be-broken-tonight-660420) | news | 2021 | 2024-08-19 |
-| [british leek confirmed as longest in the world 729205](https://www.guinnessworldrecords.com/news/2022/12/british-leek-confirmed-as-longest-in-the-world-729205) | news | 2022 | 2024-08-19 |
