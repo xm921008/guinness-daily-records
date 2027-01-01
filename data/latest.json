@@ -1,25 +1,17 @@
 {
-  "date_bj": "2026-12-31",
+  "date_bj": "2027-01-01",
   "is_baseline": false,
-  "total": 10820,
-  "new_count": 2,
+  "total": 10274,
+  "new_count": 1,
   "updated_count": 0,
   "new_records": [
     {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/150000-stone-rains-later-american-wins-collection-record-with-magic-the-gathering-cards",
-      "title": "150000 stone rains later american wins collection record with magic the gathering cards",
-      "lastmod": "2026-12-30T22:41:34.3760000Z",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/record-resolutions-gwr-title-holders-share-their-hopes-and-dreams-for-2027",
+      "title": "record resolutions gwr title holders share their hopes and dreams for 2027",
+      "lastmod": "2026-12-18T10:51:51.6850000Z",
       "year": 2026,
       "kind": "news",
-      "first_seen": "2026-12-31"
-    },
-    {
-      "url": "https://www.guinnessworldrecords.com/news/2026/12/you-know-dasher-and-dancer-but-what-about-frosty-read-about-record-breaking-snowmen",
-      "title": "you know dasher and dancer but what about frosty read about record breaking snowmen",
-      "lastmod": "2026-12-30T22:08:52.3600000Z",
-      "year": 2026,
-      "kind": "news",
-      "first_seen": "2026-12-31"
+      "first_seen": "2027-01-01"
     }
   ],
   "updated_records": []
